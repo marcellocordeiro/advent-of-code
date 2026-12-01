@@ -1,6 +1,6 @@
 use super::{Operation, parse_input};
 
-#[must_use] 
+#[must_use]
 pub fn result(input: &str) -> usize {
     let columns = parse_input(input);
 

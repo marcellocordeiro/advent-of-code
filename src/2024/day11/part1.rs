@@ -1,6 +1,6 @@
 use super::{iterate, parse_input};
 
-#[must_use] 
+#[must_use]
 pub fn result(input: &str) -> usize {
     let mut stones = parse_input(input);
 

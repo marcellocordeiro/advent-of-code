@@ -20,7 +20,7 @@ lint *ARGS:
 [group("maintenance")]
 fix *ARGS: (lint "--fix" ARGS) format
 
-# Update all project dependencies (cargo and vcpkg)
+# Update all project dependencies
 [group("maintenance")]
 update:
   cargo upgrade -i

@@ -2,7 +2,7 @@ use itertools::Itertools;
 
 use super::{Brick, parse_input};
 
-#[must_use] 
+#[must_use]
 pub fn result(input: &str) -> usize {
     let mut bricks = parse_input(input);
 

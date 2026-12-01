@@ -32,8 +32,8 @@ enum_variant_names = "allow" # Annoying
 new_without_default = "allow"
 
 [dependencies]
-colored = "3.0.0"
-itertools = "0.14.0"
+colored = "3.1.1"
+itertools = "0.15.0"
 num = "0.4.3"
-pathfinding = "4.14.0"
-regex = "1.12.2"
+pathfinding = "4.17.0"
+regex = "1.13.2"

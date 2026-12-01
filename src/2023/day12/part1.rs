@@ -1,6 +1,6 @@
 use super::{parse_input, permutations};
 
-#[must_use] 
+#[must_use]
 pub fn result(input: &str) -> usize {
     let groups = parse_input(input);
 

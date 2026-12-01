@@ -2,7 +2,7 @@ use itertools::Itertools;
 
 use super::{expand_universe, parse_input};
 
-#[must_use] 
+#[must_use]
 pub fn result(input: &str) -> usize {
     let mut universe = parse_input(input);
 
@@ -11,8 +11,8 @@ pub fn result(input: &str) -> usize {
     universe
         .galaxies
         .iter()
-        .tuple_combinations()
-        .map(|(a, b)| a.i.abs_diff(b.i) + a.j.abs_diff(b.j))
+        .array_combinations()
+        .map(|[a, b]| a.i.abs_diff(b.i) + a.j.abs_diff(b.j))
         .sum()
 }
 
