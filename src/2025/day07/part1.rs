@@ -1,10 +1,8 @@
 use std::collections::HashSet;
 
 use super::parse_input;
-use crate::{
-    common::point::{DOWN, LEFT, Point, RIGHT},
-    year2025::day07::Field,
-};
+use crate::common::point::{DOWN, LEFT, Point, RIGHT};
+use crate::year2025::day07::Field;
 
 #[must_use]
 pub fn result(input: &str) -> usize {
@@ -50,10 +48,8 @@ pub fn result(input: &str) -> usize {
 
 #[cfg(test)]
 mod tests {
-    use super::{
-        super::{INPUT, SAMPLE},
-        *,
-    };
+    use super::super::{INPUT, SAMPLE};
+    use super::*;
 
     #[test]
     fn test_sample() {

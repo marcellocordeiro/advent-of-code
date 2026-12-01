@@ -59,10 +59,8 @@ fn result_with_max_connections(input: &str, max_connections: usize) -> usize {
 
 #[cfg(test)]
 mod tests {
-    use super::{
-        super::{INPUT, SAMPLE},
-        *,
-    };
+    use super::super::{INPUT, SAMPLE};
+    use super::*;
 
     #[test]
     fn test_sample() {

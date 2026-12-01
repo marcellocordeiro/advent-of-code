@@ -103,10 +103,8 @@ fn parse_input(input: &str) -> Vec<Node> {
 
 #[cfg(test)]
 mod tests {
-    use super::{
-        super::{INPUT, SAMPLE},
-        *,
-    };
+    use super::super::{INPUT, SAMPLE};
+    use super::*;
 
     #[test]
     #[ignore = "solution is input dependant"]

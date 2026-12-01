@@ -36,10 +36,8 @@ fn get_surrounding_numbers(symbol: &EngineSymbol, numbers: &[EngineNumber]) -> V
 
 #[cfg(test)]
 mod tests {
-    use super::{
-        super::{INPUT, SAMPLE},
-        *,
-    };
+    use super::super::{INPUT, SAMPLE};
+    use super::*;
 
     #[test]
     fn test_sample() {

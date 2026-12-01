@@ -1,9 +1,7 @@
 use std::collections::HashSet;
 
-use crate::common::{
-    grid::Grid,
-    point::{DOWN, LEFT, Point, RIGHT, UP},
-};
+use crate::common::grid::Grid;
+use crate::common::point::{DOWN, LEFT, Point, RIGHT, UP};
 
 pub const INPUT: &str = include_str!("inputs/input.txt");
 pub const SAMPLE: &str = include_str!("inputs/sample.txt");

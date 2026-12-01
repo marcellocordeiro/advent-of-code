@@ -58,10 +58,8 @@ fn merge_ranges(range1: (usize, usize), range2: (usize, usize)) -> Option<(usize
 
 #[cfg(test)]
 mod tests {
-    use super::{
-        super::{INPUT, SAMPLE},
-        *,
-    };
+    use super::super::{INPUT, SAMPLE};
+    use super::*;
 
     #[test]
     fn test_sample() {

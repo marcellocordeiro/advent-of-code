@@ -29,10 +29,8 @@ fn card_count(cards: &[Card]) -> BTreeMap<i32, i32> {
 
 #[cfg(test)]
 mod tests {
-    use super::{
-        super::{INPUT, SAMPLE, parse_input},
-        *,
-    };
+    use super::super::{INPUT, SAMPLE, parse_input};
+    use super::*;
 
     #[test]
     fn test_sample_card_count() {

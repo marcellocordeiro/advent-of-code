@@ -22,10 +22,8 @@ fn each_result(game: &Game) -> i32 {
 
 #[cfg(test)]
 mod tests {
-    use super::{
-        super::{INPUT, SAMPLE, parse_game},
-        *,
-    };
+    use super::super::{INPUT, SAMPLE, parse_game};
+    use super::*;
 
     #[test]
     fn test_each_sample_line() {

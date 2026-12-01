@@ -73,10 +73,8 @@ fn go_cycle(maze: &Maze, marked_maze: &mut [Vec<i64>]) -> usize {
 
 #[cfg(test)]
 mod tests {
-    use super::{
-        super::{INPUT, SAMPLE_PART1},
-        *,
-    };
+    use super::super::{INPUT, SAMPLE_PART1};
+    use super::*;
 
     #[test]
     fn test_sample() {

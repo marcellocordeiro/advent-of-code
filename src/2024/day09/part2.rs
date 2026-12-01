@@ -66,10 +66,8 @@ fn find_free_slice(slice: &mut [Block], size: usize) -> Option<&mut [Block]> {
 
 #[cfg(test)]
 mod tests {
-    use super::{
-        super::{INPUT, SAMPLE},
-        *,
-    };
+    use super::super::{INPUT, SAMPLE};
+    use super::*;
 
     #[test]
     fn test_sample() {
