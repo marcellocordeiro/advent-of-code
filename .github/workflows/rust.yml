@@ -16,6 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
+          token: ${{ secrets.INPUTS_REPO_PAT }}
           submodules: true
 
       - name: Build
