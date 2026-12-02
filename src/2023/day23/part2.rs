@@ -103,7 +103,7 @@ fn get_intersections(grid: &Grid) {
 
 #[cfg(test)]
 mod tests {
-    use super::super::{INPUT, SAMPLE};
+    use super::super::inputs::*;
     use super::*;
 
     #[test]

@@ -18,7 +18,7 @@ fn each_result(line: &str) -> i32 {
 
 #[cfg(test)]
 mod tests {
-    use super::super::{INPUT, SAMPLE_PART1};
+    use super::super::inputs::*;
     use super::*;
 
     #[test]

@@ -33,7 +33,7 @@ pub fn result(input: &str) -> usize {
 
 #[cfg(test)]
 mod tests {
-    use super::super::{INPUT, SAMPLE1_PART1, SAMPLE2_PART1};
+    use super::super::inputs::*;
     use super::*;
 
     #[test]

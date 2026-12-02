@@ -33,7 +33,7 @@ fn parse_input(input: &str) -> Vec<Entry> {
 
 #[cfg(test)]
 mod tests {
-    use super::super::{INPUT, SAMPLE};
+    use super::super::inputs::*;
     use super::*;
 
     #[test]

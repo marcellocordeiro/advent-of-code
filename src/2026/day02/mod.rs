@@ -1,6 +1,8 @@
 use std::fmt::Write;
 
-pub const INPUT: &str = include_str!("inputs/input.txt");
+pub mod inputs {
+    pub const INPUT: &str = include_str!("inputs/input.txt");
+}
 
 pub mod part1;
 pub mod part2;

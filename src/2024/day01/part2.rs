@@ -13,7 +13,7 @@ pub fn result(input: &str) -> i32 {
 
 #[cfg(test)]
 mod tests {
-    use super::super::{INPUT, SAMPLE};
+    use super::super::inputs::*;
     use super::*;
 
     #[test]

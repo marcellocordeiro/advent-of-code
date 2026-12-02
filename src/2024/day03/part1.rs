@@ -18,12 +18,12 @@ pub fn result(input: &str) -> i32 {
 
 #[cfg(test)]
 mod tests {
-    use super::super::{INPUT, SAMPLE_1 as SAMPLE};
+    use super::super::inputs::*;
     use super::*;
 
     #[test]
     fn test_sample() {
-        let result = result(SAMPLE);
+        let result = result(SAMPLE_1);
 
         assert_eq!(result, 161);
     }

@@ -73,7 +73,7 @@ fn possible_start_points(map: &Grid<i32>) -> HashSet<Point> {
 
 #[cfg(test)]
 mod tests {
-    use super::super::{INPUT, SAMPLE};
+    use super::super::inputs::*;
     use super::*;
 
     #[test]

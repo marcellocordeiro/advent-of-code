@@ -1,7 +1,9 @@
 use crate::common::digits::{count_digits, split_digits_in_half};
 
-pub const INPUT: &str = include_str!("inputs/input.txt");
-pub const SAMPLE: &str = include_str!("inputs/sample.txt");
+pub mod inputs {
+    pub const INPUT: &str = include_str!("inputs/input.txt");
+    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
+}
 
 pub mod part1;
 pub mod part2;

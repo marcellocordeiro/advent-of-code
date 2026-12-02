@@ -3,8 +3,10 @@ use std::ops::Range;
 use itertools::Itertools;
 use regex::Regex;
 
-pub const INPUT: &str = include_str!("inputs/input.txt");
-pub const SAMPLE: &str = include_str!("inputs/sample.txt");
+pub mod inputs {
+    pub const INPUT: &str = include_str!("inputs/input.txt");
+    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
+}
 
 struct EngineNumber {
     number: i32,

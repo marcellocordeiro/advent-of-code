@@ -17,7 +17,7 @@ fn score(card: &Card) -> i32 {
 
 #[cfg(test)]
 mod tests {
-    use super::super::{INPUT, SAMPLE, parse_input};
+    use super::super::{inputs::*, parse_input};
     use super::*;
 
     #[test]

@@ -10,7 +10,7 @@ pub fn result(input: &str) -> usize {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use super::super::{INPUT, SAMPLE};
+    use super::super::inputs::*;
 
     #[test]
     fn test_sample() {

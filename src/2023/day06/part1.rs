@@ -6,7 +6,7 @@ pub fn result(input: &str) -> usize {
 }
 
 fn parse_input(input: &str) -> Vec<Race> {
-    let (times, distances) = input.split_once('\n').unwrap();
+    let (times, distances) =  input.split_once('\n').unwrap();
 
     let times = times
         .replace("Time:", "")
@@ -36,7 +36,7 @@ fn parse_input(input: &str) -> Vec<Race> {
 
 #[cfg(test)]
 mod tests {
-    use super::super::{INPUT, SAMPLE, win_count};
+    use super::super::{inputs::{INPUT, SAMPLE}, win_count};
     use super::*;
 
     #[test]

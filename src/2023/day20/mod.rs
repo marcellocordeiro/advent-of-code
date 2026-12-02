@@ -1,8 +1,10 @@
 use std::collections::HashMap;
 
-pub const INPUT: &str = include_str!("inputs/input.txt");
-pub const SAMPLE1: &str = include_str!("inputs/sample1.txt");
-pub const SAMPLE2: &str = include_str!("inputs/sample2.txt");
+pub mod inputs {
+    pub const INPUT: &str = include_str!("inputs/input.txt");
+    pub const SAMPLE1: &str = include_str!("inputs/sample1.txt");
+    pub const SAMPLE2: &str = include_str!("inputs/sample2.txt");
+}
 
 #[derive(Debug, Clone)]
 enum Module {

@@ -52,7 +52,7 @@ fn to_optimized_hand_type(cards: &str) -> HandType {
 
 #[cfg(test)]
 mod tests {
-    use super::super::{INPUT, SAMPLE};
+    use super::super::inputs::*;
     use super::*;
 
     #[test]

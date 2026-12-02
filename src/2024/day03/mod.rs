@@ -1,8 +1,10 @@
 use regex::Regex;
 
-pub const INPUT: &str = include_str!("inputs/input.txt");
-pub const SAMPLE_1: &str = include_str!("inputs/sample_1.txt");
-pub const SAMPLE_2: &str = include_str!("inputs/sample_2.txt");
+pub mod inputs {
+    pub const INPUT: &str = include_str!("inputs/input.txt");
+    pub const SAMPLE_1: &str = include_str!("inputs/sample_1.txt");
+    pub const SAMPLE_2: &str = include_str!("inputs/sample_2.txt");
+}
 
 pub mod part1;
 pub mod part2;
