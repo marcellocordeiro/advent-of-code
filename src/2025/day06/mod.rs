@@ -1,13 +1,5 @@
 use itertools::Itertools;
 
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
-pub mod part1;
-pub mod part2;
-
 #[derive(Debug, Clone, Copy)]
 enum Operation {
     Add,
@@ -74,3 +66,9 @@ fn parse_input(input: &str) -> Vec<Column> {
 
     columns
 }
+
+pub mod part1;
+pub mod part2;
+
+#[path = "../../inputs/2025/day06/mod.rs"]
+pub mod inputs;

@@ -1,11 +1,5 @@
 use pathfinding::directed::dijkstra::dijkstra;
 
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE1: &str = include_str!("inputs/sample1.txt");
-    pub const SAMPLE2: &str = include_str!("inputs/sample2.txt");
-}
-
 type Grid = Vec<Vec<usize>>;
 
 #[derive(Clone, PartialEq, Eq, Hash)]
@@ -173,3 +167,6 @@ fn parse_input(input: &str) -> Grid {
 
 pub mod part1;
 pub mod part2;
+
+#[path = "../../inputs/2023/day17/mod.rs"]
+pub mod inputs;

@@ -1,11 +1,3 @@
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
-pub mod part1;
-pub mod part2;
-
 #[derive(Debug)]
 struct Equation {
     sum: i64,
@@ -56,3 +48,9 @@ fn apply_operations(values: &[i64], ops: &[Operation]) -> i64 {
         .zip(ops.iter())
         .fold(values[0], |acc, (b, op)| op.apply(acc, *b))
 }
+
+pub mod part1;
+pub mod part2;
+
+#[path = "../../inputs/2024/day07/mod.rs"]
+pub mod inputs;

@@ -1,10 +1,5 @@
 use itertools::Itertools;
 
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
 struct Universe {
     galaxies: Vec<Galaxy>,
     i_len: usize,
@@ -75,3 +70,6 @@ fn expand_universe(universe: &mut Universe, expanding_factor: usize) {
 
 pub mod part1;
 pub mod part2;
+
+#[path = "../../inputs/2023/day11/mod.rs"]
+pub mod inputs;

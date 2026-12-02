@@ -1,8 +1,3 @@
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
 type Grid = Vec<Vec<char>>;
 
 fn get_surrounding(grid: &Grid, (i, j): (usize, usize)) -> Vec<(usize, usize)> {
@@ -26,3 +21,6 @@ fn parse_input(input: &str) -> Grid {
 
 pub mod part1;
 pub mod part2;
+
+#[path = "../../inputs/2023/day21/mod.rs"]
+pub mod inputs;

@@ -1,12 +1,5 @@
 use std::fmt::Write;
 
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-}
-
-pub mod part1;
-pub mod part2;
-
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(usize)]
 enum Waymark {
@@ -80,3 +73,9 @@ fn parse_input(input: &str) -> Vec<Waymark> {
 }
 
 // roygbv
+
+pub mod part1;
+pub mod part2;
+
+#[path = "../../inputs/2026/day02/mod.rs"]
+pub mod inputs;

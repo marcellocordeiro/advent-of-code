@@ -3,14 +3,6 @@ use std::collections::HashSet;
 use crate::common::grid::Grid;
 use crate::common::point::{DOWN, LEFT, Point, RIGHT, UP};
 
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
-pub mod part1;
-pub mod part2;
-
 fn parse_input(input: &str) -> Grid<bool> {
     Grid::from(
         input
@@ -57,3 +49,9 @@ fn accessible_rolls(grid: &Grid<bool>) -> HashSet<Point> {
 
     points
 }
+
+pub mod part1;
+pub mod part2;
+
+#[path = "../../inputs/2025/day04/mod.rs"]
+pub mod inputs;

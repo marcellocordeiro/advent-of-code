@@ -1,10 +1,5 @@
 use itertools::Itertools;
 
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
 #[allow(dead_code)]
 struct Hailstone {
     position: (isize, isize, isize),
@@ -39,3 +34,6 @@ fn parse_input(input: &str) -> Vec<Hailstone> {
 
 pub mod part1;
 pub mod part2;
+
+#[path = "../../inputs/2023/day24/mod.rs"]
+pub mod inputs;

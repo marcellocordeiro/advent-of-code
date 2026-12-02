@@ -3,11 +3,6 @@ use std::ops::Range;
 use itertools::Itertools;
 use regex::Regex;
 
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
 struct EngineNumber {
     number: i32,
     column_range: Range<usize>,
@@ -83,3 +78,6 @@ fn get_surrounding_coordinates(
 
 pub mod part1;
 pub mod part2;
+
+#[path = "../../inputs/2023/day03/mod.rs"]
+pub mod inputs;

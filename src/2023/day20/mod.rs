@@ -1,11 +1,5 @@
 use std::collections::HashMap;
 
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE1: &str = include_str!("inputs/sample1.txt");
-    pub const SAMPLE2: &str = include_str!("inputs/sample2.txt");
-}
-
 #[derive(Debug, Clone)]
 enum Module {
     Broadcaster {
@@ -135,3 +129,6 @@ fn parse_input(input: &str) -> HashMap<String, Module> {
 
 pub mod part1;
 pub mod part2;
+
+#[path = "../../inputs/2023/day20/mod.rs"]
+pub mod inputs;

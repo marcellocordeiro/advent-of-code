@@ -1,8 +1,3 @@
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
 fn hash(value: &str) -> u8 {
     value
         .chars()
@@ -15,3 +10,6 @@ fn parse_input(input: &str) -> Vec<&str> {
 
 pub mod part1;
 pub mod part2;
+
+#[path = "../../inputs/2023/day15/mod.rs"]
+pub mod inputs;

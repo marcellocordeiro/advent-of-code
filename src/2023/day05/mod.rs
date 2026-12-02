@@ -1,10 +1,5 @@
 use itertools::Itertools;
 
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
 struct Almanac {
     seeds: Vec<usize>,
     maps: Vec<Map>,
@@ -87,3 +82,6 @@ fn get_proper_min_location(seed: usize, maps: &[Map]) -> usize {
 
 pub mod part1;
 pub mod part2;
+
+#[path = "../../inputs/2023/day05/mod.rs"]
+pub mod inputs;

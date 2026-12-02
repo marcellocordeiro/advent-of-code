@@ -1,13 +1,5 @@
 use crate::common::grid::Grid;
 
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
-pub mod part1;
-pub mod part2;
-
 fn parse_input(input: &str) -> Grid<i32> {
     let raw = input
         .lines()
@@ -20,3 +12,9 @@ fn parse_input(input: &str) -> Grid<i32> {
 
     Grid::from(raw)
 }
+
+pub mod part1;
+pub mod part2;
+
+#[path = "../../inputs/2024/day10/mod.rs"]
+pub mod inputs;

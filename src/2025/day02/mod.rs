@@ -1,11 +1,3 @@
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
-pub mod part1;
-pub mod part2;
-
 fn parse_input(input: &str) -> Vec<(usize, usize)> {
     input
         .split(',')
@@ -16,3 +8,9 @@ fn parse_input(input: &str) -> Vec<(usize, usize)> {
         })
         .collect()
 }
+
+pub mod part1;
+pub mod part2;
+
+#[path = "../../inputs/2025/day02/mod.rs"]
+pub mod inputs;

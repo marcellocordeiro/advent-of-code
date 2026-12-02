@@ -1,8 +1,3 @@
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
 struct Entry {
     direction: Direction,
     steps: isize,
@@ -94,3 +89,6 @@ fn calculate_area(entries: Vec<Entry>) -> isize {
 
 pub mod part1;
 pub mod part2;
+
+#[path = "../../inputs/2023/day18/mod.rs"]
+pub mod inputs;

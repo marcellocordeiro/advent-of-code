@@ -1,11 +1,3 @@
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
-pub mod part1;
-pub mod part2;
-
 struct Database {
     ranges: Vec<(usize, usize)>,
     available_ids: Vec<usize>,
@@ -34,3 +26,9 @@ fn parse_input(input: &str) -> Database {
         available_ids,
     }
 }
+
+pub mod part1;
+pub mod part2;
+
+#[path = "../../inputs/2025/day05/mod.rs"]
+pub mod inputs;

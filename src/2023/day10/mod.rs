@@ -1,13 +1,5 @@
 use itertools::Itertools;
 
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE_PART1: &str = include_str!("inputs/sample_part1.txt");
-    pub const SAMPLE1_PART2: &str = include_str!("inputs/sample1_part2.txt");
-    pub const SAMPLE2_PART2: &str = include_str!("inputs/sample2_part2.txt");
-    pub const SAMPLE3_PART2: &str = include_str!("inputs/sample3_part2.txt");
-}
-
 #[derive(Debug)]
 struct Maze {
     tiles: Vec<Vec<Tile>>,
@@ -157,3 +149,6 @@ fn get_start_tile(tiles: &[Vec<Tile>], start: (usize, usize)) -> Tile {
 
 pub mod part1;
 pub mod part2;
+
+#[path = "../../inputs/2023/day10/mod.rs"]
+pub mod inputs;

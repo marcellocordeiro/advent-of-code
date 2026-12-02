@@ -1,10 +1,5 @@
 use std::collections::HashMap;
 
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
 struct Springs {
     conditions: String,
     ranges: Vec<usize>,
@@ -97,3 +92,6 @@ fn permutations_impl<'a>(
 
 pub mod part1;
 pub mod part2;
+
+#[path = "../../inputs/2023/day12/mod.rs"]
+pub mod inputs;

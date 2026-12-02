@@ -1,8 +1,3 @@
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
 struct Race {
     time_limit: usize,
     record_distance: usize,
@@ -56,3 +51,6 @@ fn win_count_optimized(race: &Race) -> usize {
 
 pub mod part1;
 pub mod part2;
+
+#[path = "../../inputs/2023/day06/mod.rs"]
+pub mod inputs;

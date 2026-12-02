@@ -1,10 +1,3 @@
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE1_PART1: &str = include_str!("inputs/sample1_part1.txt");
-    pub const SAMPLE2_PART1: &str = include_str!("inputs/sample2_part1.txt");
-    pub const SAMPLE_PART2: &str = include_str!("inputs/sample_part2.txt");
-}
-
 struct Guide {
     instructions: String,
     nodes: Vec<Node>,
@@ -52,3 +45,6 @@ fn parse_input(input: &str) -> Guide {
 
 pub mod part1;
 pub mod part2;
+
+#[path = "../../inputs/2023/day08/mod.rs"]
+pub mod inputs;

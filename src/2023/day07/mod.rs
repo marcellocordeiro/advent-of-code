@@ -1,8 +1,3 @@
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
 struct Hand {
     cards: String,
     bid: usize,
@@ -65,3 +60,6 @@ fn sort_hands<ToHandType>(
 
 pub mod part1;
 pub mod part2;
+
+#[path = "../../inputs/2023/day07/mod.rs"]
+pub mod inputs;

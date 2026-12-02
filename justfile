@@ -32,6 +32,7 @@ test:
 generate year day:
   echo "{{year}} day{{day}}"
   cp -r "./_template" "./src/{{year}}/day{{day}}"
+  sed -i '' 's/YEAR/{{year}}/g; s/DAY/day{{day}}/g' "./src/{{year}}/day{{day}}/mod.rs"
   #cargo generate --path ./_template --name day{{day}} --destination {{year}}
 
 generate-next-day year:

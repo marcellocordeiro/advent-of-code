@@ -1,8 +1,3 @@
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
 struct Card {
     id: i32,
     winning_nums: Vec<i32>,
@@ -55,3 +50,6 @@ fn number_matches_count(card: &Card) -> usize {
 
 pub mod part1;
 pub mod part2;
+
+#[path = "../../inputs/2023/day04/mod.rs"]
+pub mod inputs;

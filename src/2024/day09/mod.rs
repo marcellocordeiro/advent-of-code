@@ -1,13 +1,5 @@
 use itertools::Itertools;
 
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
-pub mod part1;
-pub mod part2;
-
 #[derive(Clone, Copy, PartialEq, Eq)]
 enum Block {
     Free,
@@ -61,3 +53,9 @@ fn blocks_to_string(blocks: &[Block]) -> String {
 fn print_blocks(blocks: &[Block]) {
     println!("{}", blocks_to_string(blocks));
 }
+
+pub mod part1;
+pub mod part2;
+
+#[path = "../../inputs/2024/day09/mod.rs"]
+pub mod inputs;

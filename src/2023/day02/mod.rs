@@ -1,8 +1,3 @@
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
 struct Play {
     red: i32,
     green: i32,
@@ -62,3 +57,6 @@ fn parse_game(line: &str) -> Game {
 
 pub mod part1;
 pub mod part2;
+
+#[path = "../../inputs/2023/day02/mod.rs"]
+pub mod inputs;

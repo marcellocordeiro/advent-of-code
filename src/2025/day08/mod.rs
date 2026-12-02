@@ -1,13 +1,5 @@
 use itertools::Itertools;
 
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
-pub mod part1;
-pub mod part2;
-
 #[derive(Default, Clone, PartialEq, Eq, PartialOrd, Ord, Hash)]
 struct Vec3 {
     x: i64,
@@ -53,3 +45,9 @@ fn distance_squared(a: &Vec3, b: &Vec3) -> usize {
 
     ((p1 - q1).pow(2) + (p2 - q2).pow(2) + (p3 - q3).pow(2)) as usize
 }
+
+pub mod part1;
+pub mod part2;
+
+#[path = "../../inputs/2025/day08/mod.rs"]
+pub mod inputs;

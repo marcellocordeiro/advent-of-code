@@ -1,11 +1,3 @@
-pub mod inputs {
-    pub const INPUT: &str = include_str!("inputs/input.txt");
-    pub const SAMPLE: &str = include_str!("inputs/sample.txt");
-}
-
-pub mod part1;
-pub mod part2;
-
 type Tile = (usize, usize);
 
 fn parse_input(input: &str) -> Vec<Tile> {
@@ -22,3 +14,9 @@ fn parse_input(input: &str) -> Vec<Tile> {
 fn area((x1, y1): Tile, (x2, y2): Tile) -> usize {
     (x1.abs_diff(x2) + 1) * (y1.abs_diff(y2) + 1)
 }
+
+pub mod part1;
+pub mod part2;
+
+#[path = "../../inputs/2025/day09/mod.rs"]
+pub mod inputs;
