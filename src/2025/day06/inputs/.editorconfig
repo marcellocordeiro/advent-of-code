@@ -1,0 +1,3 @@
+# Requires keeping the trailing whitespace to parse correctly
+[*.txt]
+trim_trailing_whitespace = false

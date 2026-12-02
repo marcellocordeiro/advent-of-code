@@ -30,7 +30,3 @@ indent_size = 2
 
 [*.{js,jsx,ts,tsx}]
 indent_size = 2
-
-# Requires keeping the trailing whitespace to parse correctly
-[src/2025/day06/inputs/*.txt]
-trim_trailing_whitespace = false
