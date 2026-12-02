@@ -1,4 +1,4 @@
-solutions!("2026", [day01]);
+solutions!("2026", [day01, day02,]);
 
 solutions!(
     "2025",
