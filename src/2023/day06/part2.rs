@@ -32,7 +32,8 @@ fn parse_input(input: &str) -> Race {
 
 #[cfg(test)]
 mod tests {
-    use super::super::{inputs::*, win_count};
+    use super::super::inputs::*;
+    use super::super::win_count;
     use super::*;
 
     #[test]

@@ -22,7 +22,8 @@ fn is_possible(game: &Game) -> bool {
 
 #[cfg(test)]
 mod tests {
-    use super::super::{inputs::*, parse_game};
+    use super::super::inputs::*;
+    use super::super::parse_game;
     use super::*;
 
     #[test]
