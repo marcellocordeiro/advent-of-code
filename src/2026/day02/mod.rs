@@ -40,12 +40,12 @@ impl Waymark {
 impl std::fmt::Display for Waymark {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         let ch = match self {
-            Waymark::R => 'r',
-            Waymark::O => 'o',
-            Waymark::Y => 'y',
-            Waymark::G => 'g',
-            Waymark::B => 'b',
-            Waymark::V => 'v',
+            Self::R => 'r',
+            Self::O => 'o',
+            Self::Y => 'y',
+            Self::G => 'g',
+            Self::B => 'b',
+            Self::V => 'v',
         };
 
         f.write_char(ch)
