@@ -6,12 +6,10 @@ pub fn result(input: &str) -> usize {
 
     let seed_ranges = almanac
         .seeds
-        .chunks_exact(2)
-        .map(|chunk| {
-            let [src_start, length] = chunk.try_into().unwrap();
-
-            src_start..(src_start + length)
-        })
+        .as_chunks::<2>()
+        .0
+        .iter()
+        .map(|&[src_start, length]| src_start..(src_start + length))
         .collect::<Vec<_>>();
 
     seed_ranges

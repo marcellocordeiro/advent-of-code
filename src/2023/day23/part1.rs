@@ -69,15 +69,11 @@ fn find_max(grid: &Grid) -> usize {
 
     let mut steps = vec![];
 
-    loop {
-        let Some(results) = ({
-            let success = |u: &You| u.position == end && !steps.contains(&u.weigth);
+    while let Some(results) = {
+        let success = |u: &You| u.position == end && !steps.contains(&u.weigth);
 
-            bfs(&start_u, successors, success)
-        }) else {
-            break;
-        };
-
+        bfs(&start_u, successors, success)
+    } {
         steps.push(results.len() - 1);
     }
 

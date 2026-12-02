@@ -47,7 +47,7 @@ fn result_with_max_connections(input: &str) -> usize {
             continue;
         }
 
-        last_pair = Some((a.clone(), b.clone()));
+        last_pair = Some((a, b));
 
         let b_set = std::mem::take(&mut circuits[b_set_index]);
         circuits[a_set_index].extend(b_set);

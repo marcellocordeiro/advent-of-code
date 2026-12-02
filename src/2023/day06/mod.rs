@@ -14,7 +14,12 @@ fn win_count(race: &Race) -> usize {
         .count()
 }
 
-#[allow(clippy::float_cmp, clippy::cast_precision_loss, clippy::cast_sign_loss)]
+#[allow(
+    clippy::cast_precision_loss,
+    clippy::cast_sign_loss,
+    clippy::float_cmp,
+    clippy::manual_midpoint
+)]
 fn win_count_optimized(race: &Race) -> usize {
     let (t1, t2) = {
         let t_limit = race.time_limit;

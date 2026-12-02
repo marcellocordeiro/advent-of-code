@@ -18,12 +18,12 @@ pub fn result(input: &str) -> usize {
             },
             |state, rotation| {
                 // Only adjust the cycles
-                let rotation_cycles = rotation.abs() / 100;
+                let rotation_cycles = (rotation.unsigned_abs() as usize) / 100;
                 let rotation = rotation % 100;
 
                 let state = State {
                     current: state.current,
-                    zero_count: state.zero_count + rotation_cycles as usize,
+                    zero_count: state.zero_count + rotation_cycles,
                 };
 
                 if rotation == 0 {

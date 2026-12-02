@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 
-from argparse import ArgumentParser
-import subprocess
 import shlex
-
+import subprocess
+from argparse import ArgumentParser
 
 parser = ArgumentParser()
 
@@ -14,7 +13,7 @@ parser.add_argument("test")
 
 args = parser.parse_args()
 
-test = "::".join([args.part, "tests", args.test])
+test = f"{args.part}::tests::{args.test}"
 
 command = [
     "cargo",
@@ -29,4 +28,4 @@ command = [
 ]
 
 print(shlex.join(command))
-subprocess.run(command)
+subprocess.run(command, check=True)

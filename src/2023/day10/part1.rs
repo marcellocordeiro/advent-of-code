@@ -14,7 +14,7 @@ pub fn result(input: &str) -> usize {
 
     let count = go_cycle(&maze, &mut marked_maze);
 
-    (count + 1) / 2
+    count.div_ceil(2)
 }
 
 fn go_cycle(maze: &Maze, marked_maze: &mut [Vec<i64>]) -> usize {

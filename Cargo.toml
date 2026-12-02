@@ -10,6 +10,7 @@ pedantic = { level = "warn", priority = -1 }
 
 # nursery
 missing_const_for_fn = "allow" # Noisy
+option_if_let_else = "allow"
 
 # pedantic
 cast_lossless = "allow" # Noisy and verbose
@@ -25,6 +26,7 @@ too_many_lines = "allow"
 unreadable_literal = "allow" # May not improve readability
 unused_self = "allow" # Some opcodes don't need to do anything, but keep them there for now
 verbose_bit_mask = "allow" # Less readable
+manual_assert_eq = "allow"
 
 # style
 enum_variant_names = "allow" # Annoying
@@ -34,5 +36,6 @@ new_without_default = "allow"
 colored = "3.1.1"
 itertools = "0.15.0"
 num = "0.4.3"
+paste = "1.0.15"
 pathfinding = "4.17.0"
 regex = "1.13.2"

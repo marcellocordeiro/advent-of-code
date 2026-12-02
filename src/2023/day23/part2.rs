@@ -89,11 +89,11 @@ fn get_intersections(grid: &Grid) {
     }
 
     for i in 0..grid.len() {
-        for j in 0..grid[0].len() {
+        for (j, item) in grid[i].iter().take(grid[0].len()).enumerate() {
             if intersections.contains(&(i, j)) {
                 print!("{}", "X".red());
             } else {
-                print!("{}", grid[i][j]);
+                print!("{item}");
             }
         }
 
