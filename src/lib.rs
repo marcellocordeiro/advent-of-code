@@ -2,6 +2,7 @@
 pub mod year2026 {
     pub mod day01;
     pub mod day02;
+    pub mod day03;
 }
 
 #[path = "2025"]
