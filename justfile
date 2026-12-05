@@ -37,5 +37,5 @@ generate year day:
   #cargo generate --path ./_template --name day{{day}} --destination {{year}}
 
 generate-next-day year:
-  echo "next day: $(python3 next-day.py ./src/{{year}})"
-  just --justfile {{justfile()}} generate {{year}} `python3 next-day.py ./src/{{year}}`
+  echo "next day: $(python3 next-day.py ./src/year{{year}})"
+  just --justfile {{justfile()}} generate {{year}} `python3 next-day.py ./src/year{{year}}`
