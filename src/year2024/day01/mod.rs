@@ -20,5 +20,5 @@ fn parse_input(input: &str) -> (Vec<i32>, Vec<i32>) {
 pub mod part1;
 pub mod part2;
 
-#[path = "../../inputs/year2024/day01/mod.rs"]
+#[path = "../../../inputs/year2024/day01/mod.rs"]
 pub mod inputs;

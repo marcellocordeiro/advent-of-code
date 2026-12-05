@@ -83,5 +83,5 @@ fn get_proper_min_location(seed: usize, maps: &[Map]) -> usize {
 pub mod part1;
 pub mod part2;
 
-#[path = "../../inputs/year2023/day05/mod.rs"]
+#[path = "../../../inputs/year2023/day05/mod.rs"]
 pub mod inputs;

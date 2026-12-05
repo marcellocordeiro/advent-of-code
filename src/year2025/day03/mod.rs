@@ -31,5 +31,5 @@ fn max_joltage(bank: &[usize], size: usize) -> usize {
 pub mod part1;
 pub mod part2;
 
-#[path = "../../inputs/year2025/day03/mod.rs"]
+#[path = "../../../inputs/year2025/day03/mod.rs"]
 pub mod inputs;

@@ -60,5 +60,5 @@ fn parse_input(input: &str) -> Vec<Machine> {
 pub mod part1;
 pub mod part2;
 
-#[path = "../../inputs/year2025/day10/mod.rs"]
+#[path = "../../../inputs/year2025/day10/mod.rs"]
 pub mod inputs;

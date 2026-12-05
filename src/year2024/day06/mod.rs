@@ -78,5 +78,5 @@ fn next_state(grid: &Grid<char>, position: Point, direction: Point) -> Action {
 pub mod part1;
 pub mod part2;
 
-#[path = "../../inputs/year2024/day06/mod.rs"]
+#[path = "../../../inputs/year2024/day06/mod.rs"]
 pub mod inputs;

@@ -77,5 +77,5 @@ fn parse_input(input: &str) -> Vec<Waymark> {
 pub mod part1;
 pub mod part2;
 
-#[path = "../../inputs/year2026/day02/mod.rs"]
+#[path = "../../../inputs/year2026/day02/mod.rs"]
 pub mod inputs;

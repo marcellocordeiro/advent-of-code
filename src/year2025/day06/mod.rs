@@ -70,5 +70,5 @@ fn parse_input(input: &str) -> Vec<Column> {
 pub mod part1;
 pub mod part2;
 
-#[path = "../../inputs/year2025/day06/mod.rs"]
+#[path = "../../../inputs/year2025/day06/mod.rs"]
 pub mod inputs;

@@ -35,5 +35,5 @@ fn is_safe(report: &[i32]) -> bool {
 pub mod part1;
 pub mod part2;
 
-#[path = "../../inputs/year2024/day02/mod.rs"]
+#[path = "../../../inputs/year2024/day02/mod.rs"]
 pub mod inputs;

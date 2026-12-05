@@ -18,5 +18,5 @@ fn area((x1, y1): Tile, (x2, y2): Tile) -> usize {
 pub mod part1;
 pub mod part2;
 
-#[path = "../../inputs/year2025/day09/mod.rs"]
+#[path = "../../../inputs/year2025/day09/mod.rs"]
 pub mod inputs;

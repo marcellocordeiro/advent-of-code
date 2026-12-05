@@ -168,5 +168,5 @@ fn parse_input(input: &str) -> Grid {
 pub mod part1;
 pub mod part2;
 
-#[path = "../../inputs/year2023/day17/mod.rs"]
+#[path = "../../../inputs/year2023/day17/mod.rs"]
 pub mod inputs;

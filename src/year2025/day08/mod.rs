@@ -49,5 +49,5 @@ fn distance_squared(a: &Vec3, b: &Vec3) -> usize {
 pub mod part1;
 pub mod part2;
 
-#[path = "../../inputs/year2025/day08/mod.rs"]
+#[path = "../../../inputs/year2025/day08/mod.rs"]
 pub mod inputs;

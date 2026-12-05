@@ -90,5 +90,5 @@ fn calculate_area(entries: Vec<Entry>) -> isize {
 pub mod part1;
 pub mod part2;
 
-#[path = "../../inputs/year2023/day18/mod.rs"]
+#[path = "../../../inputs/year2023/day18/mod.rs"]
 pub mod inputs;

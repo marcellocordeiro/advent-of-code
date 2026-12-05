@@ -151,5 +151,5 @@ fn parse_input(input: &str) -> Platform {
 pub mod part1;
 pub mod part2;
 
-#[path = "../../inputs/year2023/day14/mod.rs"]
+#[path = "../../../inputs/year2023/day14/mod.rs"]
 pub mod inputs;

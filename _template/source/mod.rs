@@ -5,5 +5,5 @@ fn parse_input(input: &str) -> ! {
 pub mod part1;
 pub mod part2;
 
-#[path = "../../inputs/YEAR/DAY/mod.rs"]
+#[path = "../../../inputs/YEAR/DAY/mod.rs"]
 pub mod inputs;

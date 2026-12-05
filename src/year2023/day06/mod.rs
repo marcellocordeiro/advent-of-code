@@ -52,5 +52,5 @@ fn win_count_optimized(race: &Race) -> usize {
 pub mod part1;
 pub mod part2;
 
-#[path = "../../inputs/year2023/day06/mod.rs"]
+#[path = "../../../inputs/year2023/day06/mod.rs"]
 pub mod inputs;

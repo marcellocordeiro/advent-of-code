@@ -79,5 +79,5 @@ fn get_surrounding_coordinates(
 pub mod part1;
 pub mod part2;
 
-#[path = "../../inputs/year2023/day03/mod.rs"]
+#[path = "../../../inputs/year2023/day03/mod.rs"]
 pub mod inputs;

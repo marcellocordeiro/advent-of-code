@@ -71,5 +71,5 @@ fn expand_universe(universe: &mut Universe, expanding_factor: usize) {
 pub mod part1;
 pub mod part2;
 
-#[path = "../../inputs/year2023/day11/mod.rs"]
+#[path = "../../../inputs/year2023/day11/mod.rs"]
 pub mod inputs;

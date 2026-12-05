@@ -35,5 +35,5 @@ fn iterate(stones: &mut Vec<usize>) {
 pub mod part1;
 pub mod part2;
 
-#[path = "../../inputs/year2024/day11/mod.rs"]
+#[path = "../../../inputs/year2024/day11/mod.rs"]
 pub mod inputs;

@@ -52,5 +52,5 @@ fn apply_operations(values: &[i64], ops: &[Operation]) -> i64 {
 pub mod part1;
 pub mod part2;
 
-#[path = "../../inputs/year2024/day07/mod.rs"]
+#[path = "../../../inputs/year2024/day07/mod.rs"]
 pub mod inputs;
