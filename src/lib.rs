@@ -1,4 +1,3 @@
-#[path = "2026"]
 pub mod year2026 {
     pub mod day01;
     pub mod day02;
@@ -7,7 +6,6 @@ pub mod year2026 {
     pub mod day05;
 }
 
-#[path = "2025"]
 pub mod year2025 {
     pub mod day01;
     pub mod day02;
@@ -20,7 +18,6 @@ pub mod year2025 {
     pub mod day09;
 }
 
-#[path = "2024"]
 pub mod year2024 {
     pub mod day01;
     pub mod day02;
@@ -35,7 +32,6 @@ pub mod year2024 {
     pub mod day11;
 }
 
-#[path = "2023"]
 pub mod year2023 {
     pub mod day01;
     pub mod day02;

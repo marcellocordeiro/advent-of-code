@@ -1,0 +1,82 @@
+use itertools::Itertools;
+
+use crate::common::grid::Grid;
+use crate::common::point::Point;
+
+#[derive(Debug, Clone)]
+struct Input {
+    grid: Grid<char>,
+    initial_position: Point,
+    initial_direction: Point,
+}
+
+fn parse_input(input: &str) -> Input {
+    let raw = input
+        .lines()
+        .map(|line| line.chars().collect_vec())
+        .collect_vec();
+
+    let mut initial_position = None;
+    let mut initial_direction = None;
+
+    let mut grid = Grid::from(raw);
+
+    for y in 0..grid.height {
+        for x in 0..grid.width {
+            let point = Point::new(x, y);
+            let value = grid[point];
+
+            let direction = Point::from_direction_char(value);
+
+            if let Some(direction) = direction {
+                initial_position = Some(point);
+                initial_direction = Some(direction);
+
+                grid[point] = '.';
+            }
+        }
+    }
+
+    let grid = grid;
+    let initial_position = initial_position.unwrap();
+    let initial_direction = initial_direction.unwrap();
+
+    Input {
+        grid,
+        initial_position,
+        initial_direction,
+    }
+}
+
+enum Action {
+    MoveTo { position: Point, direction: Point },
+    Finish,
+}
+
+fn next_state(grid: &Grid<char>, position: Point, direction: Point) -> Action {
+    let next_position = position + direction;
+    let within_grid = grid.contains_point(next_position);
+
+    if !within_grid {
+        return Action::Finish;
+    }
+
+    if grid[next_position] == '.' {
+        Action::MoveTo {
+            position: next_position,
+            direction,
+        }
+    } else {
+        // '#'
+        Action::MoveTo {
+            position,
+            direction: direction.rotated_90(),
+        }
+    }
+}
+
+pub mod part1;
+pub mod part2;
+
+#[path = "../../inputs/year2024/day06/mod.rs"]
+pub mod inputs;
