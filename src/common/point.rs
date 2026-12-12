@@ -1,3 +1,5 @@
+use std::ops::{Add, AddAssign, Mul, Sub, SubAssign};
+
 pub type PointDataType = i32;
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
@@ -6,7 +8,6 @@ pub struct Point {
     pub y: PointDataType,
 }
 
-// TODO: This should be a direction instead
 pub const UP: Point = Point::new(0, -1);
 pub const DOWN: Point = Point::new(0, 1);
 pub const LEFT: Point = Point::new(-1, 0);
@@ -51,7 +52,7 @@ impl Point {
     }
 }
 
-impl std::ops::Add for Point {
+impl Add for Point {
     type Output = Self;
 
     fn add(self, rhs: Self) -> Self::Output {
@@ -59,14 +60,14 @@ impl std::ops::Add for Point {
     }
 }
 
-impl std::ops::AddAssign for Point {
+impl AddAssign for Point {
     fn add_assign(&mut self, rhs: Self) {
         self.x += rhs.x;
         self.y += rhs.y;
     }
 }
 
-impl std::ops::Sub for Point {
+impl Sub for Point {
     type Output = Self;
 
     fn sub(self, rhs: Self) -> Self::Output {
@@ -74,14 +75,14 @@ impl std::ops::Sub for Point {
     }
 }
 
-impl std::ops::SubAssign for Point {
+impl SubAssign for Point {
     fn sub_assign(&mut self, rhs: Self) {
         self.x -= rhs.x;
         self.y -= rhs.y;
     }
 }
 
-impl std::ops::Mul<PointDataType> for Point {
+impl Mul<PointDataType> for Point {
     type Output = Self;
 
     /// Useful for specifying positions like `DOWN * 2`

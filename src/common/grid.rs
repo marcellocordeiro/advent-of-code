@@ -1,7 +1,11 @@
 use std::collections::HashSet;
+use std::fmt::Display;
+use std::ops::{Index, IndexMut};
 
 use super::point::Point;
 
+// Indexed by `Point`,
+// -> \/
 #[derive(Debug, Clone)]
 pub struct Grid<T> {
     pub data: Vec<T>,
@@ -30,7 +34,7 @@ impl<T> Grid<T> {
     }
 }
 
-impl<T: std::fmt::Display + Copy + Clone> Grid<T> {
+impl<T: Display + Copy + Clone> Grid<T> {
     pub fn print(&self) {
         for y in 0..self.height {
             for x in 0..self.width {
@@ -62,7 +66,7 @@ impl<T: std::fmt::Display + Copy + Clone> Grid<T> {
     }
 }
 
-impl<T> std::ops::Index<Point> for Grid<T> {
+impl<T> Index<Point> for Grid<T> {
     type Output = T;
 
     fn index(&self, index: Point) -> &Self::Output {
@@ -73,7 +77,7 @@ impl<T> std::ops::Index<Point> for Grid<T> {
     }
 }
 
-impl<T> std::ops::IndexMut<Point> for Grid<T> {
+impl<T> IndexMut<Point> for Grid<T> {
     fn index_mut(&mut self, index: Point) -> &mut Self::Output {
         let resolved_index = index.x + (index.y * self.width);
         let resolved_index = usize::try_from(resolved_index).unwrap();

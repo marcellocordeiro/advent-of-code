@@ -1,8 +1,7 @@
 use std::collections::HashSet;
 
-use colored::Colorize;
-
 use super::{Grid, parse_input};
+use crate::common::ansi::Colorize as _;
 
 #[must_use]
 pub fn result(input: &str) -> usize {
